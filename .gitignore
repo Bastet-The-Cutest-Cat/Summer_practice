@@ -1,0 +1,41 @@
+# Build outputs
+/build/
+/out/
+/bin/
+/lib/
+
+# Compiled object and dependency files
+*.o
+*.obj
+*.d
+
+# Compiled libraries and executables
+*.a
+*.lib
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exe
+*.out
+*.app
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+compile_commands.json
+*.cmake
+
+# Debug and profiling files
+*.stackdump
+*.gcda
+*.gcno
+
+# IDE and editor files
+.vscode/
+.idea/
+*.user
+*.suo
+*.sln.docstates
